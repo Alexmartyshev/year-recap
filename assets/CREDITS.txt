@@ -1,0 +1,7 @@
+Fonts: Anton and Sofia Sans Extra Condensed, SIL Open Font License 1.1, texts next to the fonts.
+
+Cut-out model, models/rvm.onnx, unchanged: Robust Video Matting (rvm_mobilenetv3_fp32.onnx, v1.0.0), Shanchuan Lin, Linjie Yang, Imran Saleemi, Soumyadip Sengupta, GNU GPL 3.0, text in models/rvm-LICENSE.txt, source: https://github.com/PeterL1n/RobustVideoMatting
+
+Background model, models/lama.onnx.1 to .4, the unchanged file cut into parts: LaMa from OpenCV Zoo (inpainting_lama_2025jan.onnx), Apache License 2.0, text in models/lama-LICENSE.txt, source: https://github.com/opencv/opencv_zoo/tree/main/models/inpainting_lama
+
+Both models are separate files that the scripts load as they are.
